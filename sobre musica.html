@@ -1,0 +1,259 @@
+<!DOCTYPE html> 
+<html lang="pt-br"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    
+    <link rel="stylesheet" href="style1.css"> <!-- Link para o arquivo CSS externo -->
+    <title>Musica</title> 
+
+    <style> /*<!-- Início do estilo CSS interno -->*/
+        html {
+            scroll-behavior: smooth; /* Habilita rolagem suave ao navegar entre seções */
+        }
+
+        body {
+            background-image: url('background.jpg'); /* Define imagem de fundo */
+            background-size: cover; /* Imagem cobre todo o fundo */
+            background-position: center; /* Centraliza a imagem */
+            background-attachment: fixed; /* Fundo permanece fixo ao rolar */
+            color: white; /* Define a cor do texto */
+        }
+
+        nav {
+            background-color: #f74409; /* Cor de fundo do menu de navegação */
+            padding: 20px 0; /* Espaçamento vertical */
+            text-align: center; /* Centraliza os itens */
+        }
+
+        nav a {
+            color: rgb(228, 216, 216); /* Cor do texto dos links */
+            text-decoration: none; /* Remove sublinhado */
+            font-weight: bold; /* Texto em negrito */
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; /* Fonte personalizada */
+            padding: 10px 15px; /* Espaçamento interno dos links */
+            margin: 0 5px; /* Espaçamento entre links */
+            display: inline-block; /* Mostra links na mesma linha */
+            transition: background-color 0.3s; /* Efeito de transição no hover */
+        }
+
+        nav a:hover {
+            background-color: rgb(192, 38, 11); /* Cor ao passar o mouse */
+            border-radius: 5px; /* Bordas arredondadas no hover */
+        }
+
+        .discografia-title {
+            background-color: red; /* Fundo vermelho para o título da discografia */
+            color: white; /* Texto branco */
+            text-align: center; /* Centralizado */
+            padding: 15px; /* Espaçamento interno */
+            font-size: 24px; /* Tamanho da fonte */
+            font-weight: bold; /* Negrito */
+            border-radius: 5px; /* Bordas arredondadas */
+            width: 50%; /* Largura da div */
+            margin: 20px auto; /* Centraliza horizontalmente */
+        }
+
+        body {
+            background-image: url('rap3.jpg'); /* Redefine imagem de fundo */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            position: relative;
+        }
+    </style> <!-- Fim do estilo interno -->
+</head>
+<body> <!-- Início do corpo da página -->
+
+    <nav> <!-- Início da barra de navegação -->
+        <a href="Index.html"><big>Inicio</big></a> <!-- Link para página inicial -->
+        <a href="#Sobre"><big>Sobre</big></a> <!-- Link para seção Sobre -->
+        <a href="#Discografia"><big>Discografia</big></a> <!-- Link para seção Discografia -->
+    </nav> <!-- Fim da navegação -->
+
+    <link rel="stylesheet" href="music.css"> <!-- CSS externo (mal posicionado, pois está dentro do <body>) -->
+</head> <!-- Fechamento duplicado indevido da tag <head> -->
+<body> <!-- Tag <body> duplicada -->
+
+    <header>
+        <h1 style="text-align: center;"> 7-minutoz </h1> <!-- Título da página -->
+    </header>
+
+    <div class="container"> <!-- Container principal -->
+        <div class="box"> <!-- Box de conteúdo -->
+            <div class="grid-container"> <!-- Container de grade -->
+
+                <div class="grid-item"> <!-- Item da grade (texto sobre o grupo) -->
+                    <p><i><big>O 7 Minutoz é um grupo brasileiro de rap nerd, fundado por Lucas A.R.T. em 2013. O grupo se destacou por criar músicas inspiradas em animes, games e cultura geek, tornando-se pioneiro nesse estilo no Brasil.</big></i></p> <!-- Parágrafo com descrição -->
+                    <br>
+                    <p><i><big>7 Minutoz é um projeto musical brasileiro criado por Lucas Olioti, mais conhecido como Luks. O projeto começou em 2012, inicialmente como um canal de YouTube voltado para raps rápidos (daí o nome "7 Minutoz", fazendo referência ao tempo médio das músicas na época). Com o tempo, o canal foi se especializando em raps nerds/geeks, especialmente sobre personagens de animes, games, filmes e quadrinhos.</big></i></p>
+                    <br>
+                    <p><i><big>2012-2014: Luks começou sozinho, fazendo raps com temas variados. A qualidade era mais amadora, mas o canal já mostrava potencial.
+
+2015-2017: O canal começou a ganhar grande notoriedade com raps de personagens de anime, como Naruto, Dragon Ball, One Piece, entre outros. A produção musical ficou mais profissional, com beats mais elaborados.
+
+2018 em diante: O 7 Minutoz cresceu muito e virou uma referência no cenário de rap geek no Brasil. Outros integrantes se juntaram ao projeto, como Rodrigo Zin, Lucas A.R.T, Gabz, entre outros.</big></i></p>
+                    <br>
+                    <p><i><big>O 7 Minutoz mistura:
+
+Rap/trap com letras densas e emocionais
+
+Narrativas épicas inspiradas em personagens icônicos
+
+Referências profundas à história dos animes e jogos
+
+Produção de alto nível, com clipes animados e colaborações com dubladores
+
+Eles se tornaram uma das maiores referências de rap nerd da América Latina, com milhões de inscritos no YouTube e músicas que ultrapassam centenas de milhões de visualizações.</big></i></p>
+                    <br>
+                    <p><i><big><strong> grupo cresceu exponencialmente no YouTube...</strong></big></i></p>
+                    <br>
+                    <p><i><big><strong> projeto foi idealizado por Lucas Olioti...</strong></big></i></p>
+                </div>
+
+                <br><br><br><br><br><br> 
+
+            </div>
+        </div>
+    </div>
+
+    <br><br><br><br><br><br><br><br><br><br><br> 
+
+    <title>Discografia</title> 
+
+    <style> /*<!-- Estilo da seção Discografia -->*/
+        .Discografia-container {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        .Discografia {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .Discografia img {
+            width: 250px;
+            height: 200px;
+            border-radius: 10px;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .Discografia img:hover {
+            transform: scale(1.1);
+        }
+
+        .Discografia p {
+            margin-top: 10px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .Discografia a {
+            color: white;
+            text-decoration: none;
+            background-color: #5f3535;
+            padding: 8px 15px;
+            border-radius: 5px;
+            display: inline-block;
+            transition: background-color 0.3s;
+            margin-top: 10px;
+        }
+
+        .Discografia a:hover {
+            background-color: #555;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+    </style> <!-- Fim do estilo da discografia -->
+
+</head> <!-- Fechamento incorreto de head (já fechado anteriormente) -->
+
+<body> <!-- Terceiro <body> - estrutura incorreta -->
+
+    <header id="Discografia"> <!-- Título da seção Discografia -->
+        <h1 class="discografia-title">Discografia</h1>
+    </header>
+
+    <div class="Discografia-container"> <!-- Container de álbuns -->
+        <div class="Discografia">
+            <img src="imag1.jpg" alt="Álbum 1"> <!-- Imagem do álbum -->
+            <p>AGENTE ZERO (2022)</p>
+        </div>
+        <div class="Discografia">
+            <img src="imag2.jpg" alt="Álbum 2">
+            <p>JINCHUURIKI (2020)</p>
+        </div>
+        <div class="Discografia">
+            <img src="imag3.jpg" alt="Álbum 3">
+            <p>7MZ Records (2020)</p>
+        </div>
+        <div class="Discografia">
+            <img src="imag4.jpg" alt="Álbum 4">
+            <p>NERDSTAR (2016)</p>
+        </div>
+    </div> <!-- Fim da seção Discografia -->
+
+    <br><br><br><br><br><br><br><br><br> <!-- Espaço adicional -->
+
+    <style>/* <!-- Estilos do rodapé -->*/
+        .footer-container {
+            background-color: #dd0808;
+            color: white;
+            text-align: center;
+            padding: 10px 10px;
+            position: relative;
+            bottom: 100; /* Pode causar comportamento inesperado */
+            width: 100%;
+        }
+
+        .footer-icons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 10px;
+        }
+
+        .footer-icons a {
+            display: inline-block;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .footer-icons a:hover {
+            transform: scale(1.2); /* Aumenta ícone no hover */
+        }
+
+        .footer-icons img {
+            width: 60px;
+            height: 40px;
+            transition: filter 0.3s ease-in-out;
+        }
+
+        .footer-icons a:hover img {
+            filter: brightness(80%) sepia(1); /* Aplica efeito no hover */
+        }
+    </style>
+
+    <footer class="footer-container"> <!-- Rodapé -->
+        <p>Siga-nos:</p>
+        <div class="footer-icons">
+            <a href="https://instagram.com" target="_blank">
+                <img src="instagram.png" alt="Instagram">
+            </a>
+            <a href="https://github.com" target="_blank">
+                <img src="github.png" alt="GitHub">
+            </a>
+        </div>
+    </footer>
+
+</body> 
+</html> 

@@ -1,0 +1,342 @@
+<!DOCTYPE html>                                                                                                                                                                                                                    
+<html lang="pt-br"> 
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <link rel="stylesheet" href="style1.css">  <!-- Importa um arquivo CSS externo -->
+    <title>Musica</title> 
+
+    <style>/* <!-- Início de estilos CSS internos -->*/
+        html {
+            scroll-behavior: smooth; /* Faz a rolagem da página ser suave ao clicar nos links */
+        }
+
+        nav {
+            background-color: #fd3d03; /* Cor de fundo da barra de navegação */
+            padding: 10px 0; /* Espaçamento superior e inferior */
+            text-align: center; /* Centraliza os itens do nav */
+        }
+
+        nav a {
+            color: rgb(255, 250, 250); /* Cor do texto dos links */
+            text-decoration: none; /* Remove o sublinhado dos links */
+            font-weight: bold; /* Texto em negrito */
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; /* Define a fonte */
+            padding: 8px 8px; /* Espaçamento interno */
+            margin: 0 5px; /* Espaçamento lateral entre os links */
+            display: inline-block; /* Os links ficam lado a lado */
+            transition: background-color 0.3s; /* Animação na mudança da cor de fundo */
+        }
+
+        nav a:hover {
+            background-color: rgb(156, 40, 20); /* Cor de fundo ao passar o mouse */
+            border-radius: 5px; /* Bordas arredondadas no hover */
+        }
+    </style> <!-- Fim do bloco de estilos internos -->
+</head> <!-- Fim do cabeçalho -->
+
+<body> <!-- Início do corpo da página -->
+
+    <nav> <!-- Início da barra de navegação -->
+        <a href="#Músicas">Músicas</a> <!-- Link para a seção de músicas -->
+        <a href="#Álbuns">Álbuns</a> <!-- Link para a seção de álbuns -->
+        <a href="#Galeria de Fotos">Galeria de Fotos</a> <!-- Link para a seção de galeria -->
+        <a href="sobre musica.html">Sobre</a> <!-- Link para outra página chamada sobre musica -->
+    </nav> <!-- Fim da barra de navegação -->
+
+    <h1>Playlist Musicas</h1> <!-- Título principal da seção de músicas -->
+    <div class="playlist"> <!-- Container principal da playlist -->
+        <div class="music"> <!-- Música individual -->
+            <p>Rap da Akatsuki (Naruto)</p> <!-- Nome da música -->
+            <a href="https://www.youtube.com/watch?v=-oYMo8k22Vw" target="_blank" class="btn">Ouça aqui</a> <!-- Link do YouTube -->
+        </div>
+        <div class="music">
+            <p>Capitão Pátria (The Boys)</p>
+            <a href="https://www.youtube.com/watch?v=MB7_IuMWXlo" target="_blank" class="btn">Ouça aqui</a>
+        </div>
+        <div class="music">
+            <p>Rap do Mikey (Tokyo Revengers)</p>
+            <a href="https://www.youtube.com/watch?v=ALA7CoagMUk" target="_blank" class="btn">Ouça aqui</a>
+        </div>
+        <div class="music">
+            <p>Armin (Attack on Titan)</p>
+            <a href="https://www.youtube.com/watch?v=koK9EOEANIc" target="_blank" class="btn">Ouça aqui</a>
+        </div>
+        <div class="music">
+            <p>Rap do Nagato (Naruto)</p>
+            <a href="https://www.youtube.com/watch?v=iUM3YdqwgPg" target="_blank" class="btn">Ouça aqui</a>
+        </div>
+        <div class="music">
+            <p>Rap do Obito (Naruto)</p>
+            <a href="https://www.youtube.com/watch?v=1mwTKq_6tCo" target="_blank" class="btn">Ouça aqui</a>
+        </div>
+        <div class="music">
+            <p>Rap do Madara (Naruto)</p>
+            <a href="https://www.youtube.com/watch?v=fMut2esOT5w" target="_blank" class="btn">Ouça aqui</a>
+        </div>
+        <div class="music">
+            <p>Rap do Doflamingo (One Piece)</p>
+            <a href="https://www.youtube.com/watch?v=6CXJ61UaDhE" target="_blank" class="btn">Ouça aqui</a>
+        </div>
+        <div class="music">
+            <p>Rap do Zoro (One Piece)</p>
+            <a href="https://www.youtube.com/watch?v=EUMNqA-KM5U" target="_blank" class="btn">Ouça aqui</a>
+        </div>
+        <div class="music">
+            <p>Rap do Luffy (One Piece)</p>
+            <a href="https://www.youtube.com/watch?v=ivGBhIg-zK4" target="_blank" class="btn">Ouça aqui</a>
+        </div>
+    </div> <!-- Fim da playlist -->
+   
+    <title>Álbuns</title> <!-- Título repetido (inválido fora do <head>) -->
+
+    <style> /*<!-- Estilo da seção de álbuns -->*/
+        .album-container {
+            
+            justify-content: center; /* Centraliza os álbuns */
+            gap: 20px; /* Espaçamento entre eles */
+            margin-top: 50px; /* Espaçamento superior */
+        }
+
+        .album {
+            text-align: center; /* Centraliza o conteúdo */
+        }
+
+        .album img {
+            width: 200px; /* Largura da imagem */
+            height: 100px; /* Altura da imagem */
+            border-radius: 10px; /* Borda arredondada */
+            transition: transform 0.3s ease-in-out; /* Transição suave de escala */
+        }
+
+        .album img:hover {
+            transform: scale(1.1); /* Aumenta a imagem ao passar o mouse */
+        }
+
+        .album p {
+            margin-top: 10px; /* Espaçamento superior do texto */
+            font-size: 18px; /* Tamanho da fonte */
+        }
+
+        .album a {
+            color: rgb(134, 71, 71); /* Cor do texto do link */
+            text-decoration: none; /* Remove sublinhado */
+            background-color: #5f3535; /* Cor de fundo */
+            padding: 5px 10px; /* Espaçamento interno */
+            border-radius: 5px; /* Bordas arredondadas */
+            display: inline-block; /* Exibe em linha */
+            transition: background-color 0.3s; /* Transição de cor */
+        }
+
+        .album a:hover {
+            background-color: #555; /* Cor ao passar o mouse */
+        }
+    </style>
+
+    </head>                                                                                                                          
+    <body>
+
+        <header id="Álbuns"> <!-- Cabeçalho da seção de álbuns -->
+            <h1>Álbuns</h1>
+        </header>
+
+        <div class="album-container"> <!-- Container para os álbuns -->
+            <div class="album">
+                <img src="imag1.jpg" alt="Álbum 1"> <!-- Imagem do álbum -->
+                <p><a href="https://www.ouvirmusica.com.br/7-minutoz/">Álbum 1 - Ver músicas</a></p>
+            </div>
+
+            <div class="album">
+                <img src="imag2.jpg" alt="Álbum 2">
+                <p><a href="https://www.deezer.com/br/artist/13641693/top_track">Álbum 2 - Ver músicas</a></p>
+            </div>
+
+            <div class="album">
+                <img src="imag3.jpg" alt="Álbum 3">
+                <p><a href="https://soundcloud.com/7-minutoz">Álbum 3 - Ver músicas</a></p>
+            </div>
+        </div> 
+
+    </body>
+
+    <header id="Galeria de Fotos"> <!-- Início da galeria (vazio) -->
+    </header>
+
+<style>/* <!-- Estilos para a galeria -->*/
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #1c1c1c; /* Cor de fundo escura */
+        color: white; /* Cor do texto */
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        display: flex;
+        justify-content: center;
+        padding: 50px;
+    }
+
+    .box {
+        background-color: #f74409;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+        width: 70%;
+        text-align: center;
+    }
+
+    .grid-item img {
+        max-width: 150px;
+        border-radius: 10px;
+        margin: 10px;
+        transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    }
+
+    .brightness {
+        filter: brightness(2000%);
+    }
+
+    .grayscale {
+        filter: grayscale(100%);
+    }
+
+    .huerotate {
+        filter: hue-rotate(140deg);
+    }
+
+    .sepia {
+        filter: sepia(100%);
+    }
+</style>
+
+<div class="container"> <!-- Container da galeria -->
+    <div class="box">
+        <p><big>Galeria de Fotos</big></p> <!-- Título da galeria -->
+        <div class="grid-item"> <!-- Imagens com filtros -->
+            <img class="grayscale" src="rap1.jpg" alt="Rap">
+            <img class="sepia" src="rap2.jpg" alt="Rap">
+            <img class="brightness" src="rap3.jpg" alt="Rap">
+            <img src="rap4.jpg" alt="Rap">
+            <img class="huerotate" src="rap5.jpg" alt="Rap">
+        </div>
+    </div>
+</div>
+
+<!-- Comentários -->
+<style> /*<!-- Estilo da seção de comentários -->*/
+    .comentario-container {
+        width: 60%;
+        margin: 50px auto;
+        padding: 20px;
+        background-color: #f74409;
+        color: white;
+        border-radius: 10px;
+        box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+        text-align: center;
+    }
+
+    .comentario-container h2 {
+        margin-bottom: 20px;
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+    .comentario-container form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .comentario-container input,
+    .comentario-container textarea {
+        width: 80%;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 5px;
+        border: none;
+        font-size: 16px;
+    }
+
+    .comentario-container textarea {
+        height: 100px;
+    }
+
+    .comentario-container button {
+        background-color: #333;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+
+    .comentario-container button:hover {
+        background-color: #555;
+    }
+</style>
+
+<section id="comentário" class="comentario-container"> <!-- Seção para enviar comentários -->
+    <h2>Deixe seu Comentário</h2>
+    <form> <!-- Formulário de comentário -->
+        <input type="text" placeholder="Seu nome">
+        <textarea placeholder="Escreva seu comentário aqui..."></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<!-- Rodapé -->
+<style> /*<!-- Estilos para o rodapé -->*/
+    .footer-container {
+        background-color: #eb0303;
+        color: white;
+        text-align: center;
+        padding: 10px 10px;
+        position: relative;
+        bottom: 10;
+        width: 100%;
+    }
+
+    .footer-icons {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        margin-top: 10px;
+    }
+
+    .footer-icons a {
+        display: inline-block;
+        transition: transform 0.3s ease-in-out;
+    }
+
+    .footer-icons a:hover {
+        transform: scale(1.2);
+    }
+
+    .footer-icons img {
+        width: 60px;
+        height: 40px;
+        transition: filter 0.3s ease-in-out;
+    }
+
+    .footer-icons a:hover img {
+        filter: brightness(80%) sepia(1);
+    }
+</style>
+
+<footer class="footer-container"> <!-- Rodapé da página -->
+    <p>Siga-nos:</p>
+    <div class="footer-icons"> <!-- Ícones de redes sociais -->
+        <a href="https://instagram.com" target="_blank">
+            <img src="instagram.png" alt="Instagram">
+        </a>
+        <a href="https://github.com" target="_blank">
+            <img src="github.png" alt="GitHub">
+        </a>
+    </div>
+</footer>
+
+</body> 
+</html> 
